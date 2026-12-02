@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cafe-950: #2a1409;
+  --color-cafe-900: #3b1d0e;
+  --color-cafe-800: #4a2511;
+  --color-cafe-700: #6b3a1f;
+  --color-cafe-100: #f1e6d8;
+  --color-creme: #faf6f0;
+  --color-custo: #b42318;
+  --color-oferta: #1f5fbf;
+  --color-alerta: #92400e;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html { background: var(--color-creme); color: #1c1917; -webkit-text-size-adjust: 100%; }
+body { min-height: 100dvh; }
+
+/* Foco sempre visível e com contraste */
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.recharts-wrapper :focus { outline: none; }
+
+@media print {
+  @page { margin: 12mm; }
+  html, body { background: #fff !important; }
+  .no-print { display: none !important; }
+  .print-break { break-inside: avoid; }
+  details.avancado { display: none; }
+  .shadow, .shadow-sm { box-shadow: none !important; }
+}
